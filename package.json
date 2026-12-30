@@ -1,0 +1,10 @@
+{
+  "name": "steam-compatibility-checker",
+  "version": "1.1.2",
+  "private": true,
+  "description": "Millennium v3 plugin that checks local hardware and ProtonDB compatibility on Steam store pages (EN/FR).",
+  "scripts": {
+    "build": "node -e \"const fs=require('fs'); fs.mkdirSync('.millennium/Dist',{recursive:true}); fs.copyFileSync('webkit/index.js','.millennium/Dist/webkit.js'); console.log('Built .millennium/Dist/webkit.js');\""
+  },
+  "license": "MIT"
+}

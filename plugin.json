@@ -1,0 +1,13 @@
+{
+  "$schema": "https://raw.githubusercontent.com/SteamClientHomebrew/Millennium/main/src/sys/plugin-schema.json",
+  "name": "steam-compatibility-checker",
+  "common_name": "Steam Compatibility Checker",
+  "description": "Checks locally whether your PC or Mac (Linux / SteamOS, Windows, macOS) can run any Steam game and displays OS/ProtonDB compatibility directly on store pages (EN/FR).",
+  "version": "1.1.2",
+  "backendType": "lua",
+  "backend": "backend",
+  "useBackend": true,
+  "include": [
+    "py_modules"
+  ]
+}
